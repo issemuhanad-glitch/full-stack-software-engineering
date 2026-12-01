@@ -1,0 +1,28 @@
+{
+  "name": "full-stack-software-engineering",
+  "version": "1.0.0",
+  "description": "My Full Stack Software Engineering cohort assignments and projects",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/issemuhanad-glitch/full-stack-software-engineering.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/issemuhanad-glitch/full-stack-software-engineering/issues"
+  },
+  "homepage": "https://github.com/issemuhanad-glitch/full-stack-software-engineering#readme",
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
